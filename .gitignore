@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+inputs/*.csv
+results/model.joblib
+results/labeled_data.csv
+results/test_predictions.csv
+.qa/
+~$*
+.inputs-download.lock
+.inputs-download-*/

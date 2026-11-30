@@ -1,0 +1,11 @@
+{
+  "ticker": "AAPL",
+  "as_of": "2025-12-31",
+  "model": "MLP",
+  "probabilities": {
+    "LOSS": 0.5421545997093508,
+    "TIMEOUT": 0.18000836395821687,
+    "WIN": 0.27783703633243245
+  },
+  "status": "research_only"
+}

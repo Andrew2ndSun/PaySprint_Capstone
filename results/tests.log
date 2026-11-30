@@ -1,0 +1,8 @@
+test_same_day_ambiguity_is_stop (test_capstone.CapstoneTests.test_same_day_ambiguity_is_stop) ... ok
+test_saved_models_generate_valid_probabilities (test_capstone.CapstoneTests.test_saved_models_generate_valid_probabilities) ... ok
+test_saved_split_is_purged (test_capstone.CapstoneTests.test_saved_split_is_purged) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.084s
+
+OK

@@ -1,0 +1,165 @@
+{
+  "splits": {
+    "train": {
+      "rows": 830,
+      "dates": 83,
+      "first": "2015-01-02",
+      "last": "2021-11-03",
+      "outcomes": {
+        "LOSS": 392,
+        "WIN": 313,
+        "TIMEOUT": 125
+      }
+    },
+    "validation": {
+      "rows": 230,
+      "dates": 23,
+      "first": "2022-01-04",
+      "last": "2023-11-06",
+      "outcomes": {
+        "LOSS": 131,
+        "WIN": 81,
+        "TIMEOUT": 18
+      }
+    },
+    "test": {
+      "rows": 230,
+      "dates": 23,
+      "first": "2024-01-08",
+      "last": "2025-11-10",
+      "outcomes": {
+        "LOSS": 109,
+        "WIN": 99,
+        "TIMEOUT": 22
+      }
+    }
+  },
+  "metrics": {
+    "Frequency": {
+      "config": "prior",
+      "validation_brier": 0.5607618951447485,
+      "test_brier": 0.5868488516664876,
+      "log_loss": 0.9563624024372254,
+      "macro_f1": 0.21435594886922318,
+      "confusion_matrix": [
+        [
+          109,
+          0,
+          0
+        ],
+        [
+          22,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0
+        ]
+      ]
+    },
+    "Logistic": {
+      "config": "C=0.1",
+      "validation_brier": 0.5683550261755477,
+      "test_brier": 0.5702600890311477,
+      "log_loss": 0.9364723992816905,
+      "macro_f1": 0.333719806763285,
+      "confusion_matrix": [
+        [
+          98,
+          0,
+          11
+        ],
+        [
+          18,
+          0,
+          4
+        ],
+        [
+          75,
+          0,
+          24
+        ]
+      ]
+    },
+    "Forest": {
+      "config": "depth=3",
+      "validation_brier": 0.5755304021227876,
+      "test_brier": 0.588575251820078,
+      "log_loss": 0.9594433011216223,
+      "macro_f1": 0.3055072463768116,
+      "confusion_matrix": [
+        [
+          94,
+          0,
+          15
+        ],
+        [
+          18,
+          0,
+          4
+        ],
+        [
+          79,
+          0,
+          20
+        ]
+      ]
+    },
+    "MLP": {
+      "config": "alpha=1",
+      "validation_brier": 0.565618092149853,
+      "test_brier": 0.5728955381252749,
+      "log_loss": 0.9422109051831831,
+      "macro_f1": 0.3307246309498928,
+      "confusion_matrix": [
+        [
+          91,
+          0,
+          18
+        ],
+        [
+          17,
+          0,
+          5
+        ],
+        [
+          72,
+          0,
+          27
+        ]
+      ]
+    }
+  },
+  "classes": [
+    "LOSS",
+    "TIMEOUT",
+    "WIN"
+  ],
+  "validation_winner": "Frequency",
+  "mlp_minus_frequency": -0.013953313541212852,
+  "bootstrap_ci": [
+    -0.045544959273474794,
+    0.012098233583489755
+  ],
+  "supports_hypothesis": false,
+  "skipped": [],
+  "purged": 20,
+  "seed": 590,
+  "sklearn": "1.9.0",
+  "input_sha256": {
+    "0000.csv": "13bc67da577d9e8ed82fbde32f1c65be62818a15419057cc95af4ecb75743472",
+    "0001.csv": "12cae6c208a4ddd3d33caa37a3faee401541cd44fc3c03fd5146aa83edf71c4b",
+    "0002.csv": "0a61246de6c1dcdd17318833d560c29ca00e7d3e601828382bdd2321ccbd24dc",
+    "0003.csv": "372758b2c52ec28dc49ed989f06847c5312e4a9db445eca55069fb9094b2a588",
+    "0004.csv": "476af782870aee83fe8c6214e7ff50b892fa547f069610be00ef0b4ba70f5b80",
+    "0005.csv": "92ff9db2007576a6e8e7fdcdc43dee97c389ffae160c5704f086670c4c809ebf",
+    "0006.csv": "1584516b9548cf5dbe5a5bfadcb39841891f1b31e7d5a0a376a99b0afe118357",
+    "0007.csv": "9e9d27b174bf4979bc671fc2e87ca3c53f1053f2ee63e04e33237b195552fe07",
+    "0008.csv": "4c23ba1973a366efb1ba57459d7e3529f25c1b33f3a1b78b4c766b3b67a393c3",
+    "0009.csv": "82b02237abfd72937f29a896cd89d4c908bb0e68ce463b1a5435dd97fb3ba4ca",
+    "0010.csv": "1b233ff943038f211b1ede82440c2040e9aeceee53cb2761e5659730db7b3295",
+    "manifest.json": "4538a99115bc846650d66eb662426e7e095f48a2aa4fe2924fb94fd9647c7f1d"
+  }
+}

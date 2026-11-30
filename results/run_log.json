@@ -1,0 +1,291 @@
+{
+  "root": "E:\\AAI\\AAI590\\PaySprint_Capstone",
+  "started_utc": "2026-11-30T21:02:34.854251+00:00",
+  "commands": [
+    {
+      "name": "train",
+      "args": [
+        "capstone.py",
+        "train"
+      ],
+      "exit_code": 0,
+      "started_utc": "2026-11-30T21:02:34.863895+00:00",
+      "finished_utc": "2026-11-30T21:02:51.524566+00:00",
+      "stderr": "C:\\Users\\andre\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sklearn\\neural_network\\_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (500) reached and the optimization hasn't converged yet.\n  warnings.warn(\n"
+    },
+    {
+      "name": "eda",
+      "args": [
+        "eda.py"
+      ],
+      "exit_code": 0,
+      "started_utc": "2026-11-30T21:02:51.524566+00:00",
+      "finished_utc": "2026-11-30T21:02:54.056054+00:00",
+      "stderr": ""
+    },
+    {
+      "name": "tests",
+      "args": [
+        "-m",
+        "unittest",
+        "discover",
+        "-v"
+      ],
+      "exit_code": 0,
+      "started_utc": "2026-11-30T21:02:54.056054+00:00",
+      "finished_utc": "2026-11-30T21:02:56.702278+00:00",
+      "stderr": "test_same_day_ambiguity_is_stop (test_capstone.CapstoneTests.test_same_day_ambiguity_is_stop) ... ok\ntest_saved_models_generate_valid_probabilities (test_capstone.CapstoneTests.test_saved_models_generate_valid_probabilities) ... ok\ntest_saved_split_is_purged (test_capstone.CapstoneTests.test_saved_split_is_purged) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.084s\n\nOK\n"
+    },
+    {
+      "name": "demo_default",
+      "args": [
+        "capstone.py",
+        "predict",
+        "--ticker",
+        "AAPL",
+        "--date",
+        "2025-12-31"
+      ],
+      "exit_code": 0,
+      "started_utc": "2026-11-30T21:02:56.702278+00:00",
+      "finished_utc": "2026-11-30T21:02:59.365100+00:00",
+      "stderr": ""
+    },
+    {
+      "name": "demo_mlp",
+      "args": [
+        "capstone.py",
+        "predict",
+        "--ticker",
+        "AAPL",
+        "--date",
+        "2025-12-31",
+        "--model",
+        "MLP"
+      ],
+      "exit_code": 0,
+      "started_utc": "2026-11-30T21:02:59.365100+00:00",
+      "finished_utc": "2026-11-30T21:03:01.995960+00:00",
+      "stderr": ""
+    }
+  ],
+  "before_hashes": {
+    "build_report.py": "3119d14cd0ef6e250c71842277e7805b326aba24fc8ac3a6ef2789b60d914c0e",
+    "capstone.py": "a2ea569b3f7df864b2ab3169df8a616b0fbaf273c66433e5c9f051d07f995208",
+    "eda.py": "70be6f08e6c77e0c5ea89053416e6a7337078862593d40615115b0bc4b6b805e",
+    "test_capstone.py": "7c105739da8a3132c7d073e72c17e7fb7fe08c55cbed65b5aeec840084124064",
+    "paysprint\\config.py": "709ad57f197fbc016713744f34936caa9ff3f478444bad4def63fc2c90244e43",
+    "paysprint\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "paysprint\\analysis\\quantitative.py": "a80b0dee95cb2cc2049d80640da1f87efd45600f8600f5b69e9ceb508d63b7cc",
+    "paysprint\\analysis\\research.py": "a61a8be83d741d60535c771e7904eec9798370cdba082ebe00a79af71e363a5f",
+    "paysprint\\analysis\\signals.py": "6c2ea3e5818a766dfc55169d0442550bfce5faa485eea06c9b8502363f5119b1",
+    "paysprint\\analysis\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "paysprint\\trading\\engine.py": "035c9894df94e2f7d1c14b8a57831f829ee2fb8580198d81fed3b353ec910001",
+    "paysprint\\trading\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "inputs\\0000.csv": "13bc67da577d9e8ed82fbde32f1c65be62818a15419057cc95af4ecb75743472",
+    "inputs\\0001.csv": "12cae6c208a4ddd3d33caa37a3faee401541cd44fc3c03fd5146aa83edf71c4b",
+    "inputs\\0002.csv": "0a61246de6c1dcdd17318833d560c29ca00e7d3e601828382bdd2321ccbd24dc",
+    "inputs\\0003.csv": "372758b2c52ec28dc49ed989f06847c5312e4a9db445eca55069fb9094b2a588",
+    "inputs\\0004.csv": "476af782870aee83fe8c6214e7ff50b892fa547f069610be00ef0b4ba70f5b80",
+    "inputs\\0005.csv": "92ff9db2007576a6e8e7fdcdc43dee97c389ffae160c5704f086670c4c809ebf",
+    "inputs\\0006.csv": "1584516b9548cf5dbe5a5bfadcb39841891f1b31e7d5a0a376a99b0afe118357",
+    "inputs\\0007.csv": "9e9d27b174bf4979bc671fc2e87ca3c53f1053f2ee63e04e33237b195552fe07",
+    "inputs\\0008.csv": "4c23ba1973a366efb1ba57459d7e3529f25c1b33f3a1b78b4c766b3b67a393c3",
+    "inputs\\0009.csv": "82b02237abfd72937f29a896cd89d4c908bb0e68ce463b1a5435dd97fb3ba4ca",
+    "inputs\\0010.csv": "1b233ff943038f211b1ede82440c2040e9aeceee53cb2761e5659730db7b3295",
+    "inputs\\manifest.json": "4538a99115bc846650d66eb662426e7e095f48a2aa4fe2924fb94fd9647c7f1d"
+  },
+  "after_hashes": {
+    "build_report.py": "3119d14cd0ef6e250c71842277e7805b326aba24fc8ac3a6ef2789b60d914c0e",
+    "capstone.py": "a2ea569b3f7df864b2ab3169df8a616b0fbaf273c66433e5c9f051d07f995208",
+    "eda.py": "70be6f08e6c77e0c5ea89053416e6a7337078862593d40615115b0bc4b6b805e",
+    "test_capstone.py": "7c105739da8a3132c7d073e72c17e7fb7fe08c55cbed65b5aeec840084124064",
+    "paysprint\\config.py": "709ad57f197fbc016713744f34936caa9ff3f478444bad4def63fc2c90244e43",
+    "paysprint\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "paysprint\\analysis\\quantitative.py": "a80b0dee95cb2cc2049d80640da1f87efd45600f8600f5b69e9ceb508d63b7cc",
+    "paysprint\\analysis\\research.py": "a61a8be83d741d60535c771e7904eec9798370cdba082ebe00a79af71e363a5f",
+    "paysprint\\analysis\\signals.py": "6c2ea3e5818a766dfc55169d0442550bfce5faa485eea06c9b8502363f5119b1",
+    "paysprint\\analysis\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "paysprint\\trading\\engine.py": "035c9894df94e2f7d1c14b8a57831f829ee2fb8580198d81fed3b353ec910001",
+    "paysprint\\trading\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "inputs\\0000.csv": "13bc67da577d9e8ed82fbde32f1c65be62818a15419057cc95af4ecb75743472",
+    "inputs\\0001.csv": "12cae6c208a4ddd3d33caa37a3faee401541cd44fc3c03fd5146aa83edf71c4b",
+    "inputs\\0002.csv": "0a61246de6c1dcdd17318833d560c29ca00e7d3e601828382bdd2321ccbd24dc",
+    "inputs\\0003.csv": "372758b2c52ec28dc49ed989f06847c5312e4a9db445eca55069fb9094b2a588",
+    "inputs\\0004.csv": "476af782870aee83fe8c6214e7ff50b892fa547f069610be00ef0b4ba70f5b80",
+    "inputs\\0005.csv": "92ff9db2007576a6e8e7fdcdc43dee97c389ffae160c5704f086670c4c809ebf",
+    "inputs\\0006.csv": "1584516b9548cf5dbe5a5bfadcb39841891f1b31e7d5a0a376a99b0afe118357",
+    "inputs\\0007.csv": "9e9d27b174bf4979bc671fc2e87ca3c53f1053f2ee63e04e33237b195552fe07",
+    "inputs\\0008.csv": "4c23ba1973a366efb1ba57459d7e3529f25c1b33f3a1b78b4c766b3b67a393c3",
+    "inputs\\0009.csv": "82b02237abfd72937f29a896cd89d4c908bb0e68ce463b1a5435dd97fb3ba4ca",
+    "inputs\\0010.csv": "1b233ff943038f211b1ede82440c2040e9aeceee53cb2761e5659730db7b3295",
+    "inputs\\manifest.json": "4538a99115bc846650d66eb662426e7e095f48a2aa4fe2924fb94fd9647c7f1d"
+  },
+  "code_and_inputs_unchanged": true,
+  "finished_utc": "2026-11-30T21:03:02.004623+00:00",
+  "metrics": {
+    "splits": {
+      "train": {
+        "rows": 830,
+        "dates": 83,
+        "first": "2015-01-02",
+        "last": "2021-11-03",
+        "outcomes": {
+          "LOSS": 392,
+          "WIN": 313,
+          "TIMEOUT": 125
+        }
+      },
+      "validation": {
+        "rows": 230,
+        "dates": 23,
+        "first": "2022-01-04",
+        "last": "2023-11-06",
+        "outcomes": {
+          "LOSS": 131,
+          "WIN": 81,
+          "TIMEOUT": 18
+        }
+      },
+      "test": {
+        "rows": 230,
+        "dates": 23,
+        "first": "2024-01-08",
+        "last": "2025-11-10",
+        "outcomes": {
+          "LOSS": 109,
+          "WIN": 99,
+          "TIMEOUT": 22
+        }
+      }
+    },
+    "metrics": {
+      "Frequency": {
+        "config": "prior",
+        "validation_brier": 0.5607618951447485,
+        "test_brier": 0.5868488516664876,
+        "log_loss": 0.9563624024372254,
+        "macro_f1": 0.21435594886922318,
+        "confusion_matrix": [
+          [
+            109,
+            0,
+            0
+          ],
+          [
+            22,
+            0,
+            0
+          ],
+          [
+            99,
+            0,
+            0
+          ]
+        ]
+      },
+      "Logistic": {
+        "config": "C=0.1",
+        "validation_brier": 0.5683550261755477,
+        "test_brier": 0.5702600890311477,
+        "log_loss": 0.9364723992816905,
+        "macro_f1": 0.333719806763285,
+        "confusion_matrix": [
+          [
+            98,
+            0,
+            11
+          ],
+          [
+            18,
+            0,
+            4
+          ],
+          [
+            75,
+            0,
+            24
+          ]
+        ]
+      },
+      "Forest": {
+        "config": "depth=3",
+        "validation_brier": 0.5755304021227876,
+        "test_brier": 0.588575251820078,
+        "log_loss": 0.9594433011216223,
+        "macro_f1": 0.3055072463768116,
+        "confusion_matrix": [
+          [
+            94,
+            0,
+            15
+          ],
+          [
+            18,
+            0,
+            4
+          ],
+          [
+            79,
+            0,
+            20
+          ]
+        ]
+      },
+      "MLP": {
+        "config": "alpha=1",
+        "validation_brier": 0.565618092149853,
+        "test_brier": 0.5728955381252749,
+        "log_loss": 0.9422109051831831,
+        "macro_f1": 0.3307246309498928,
+        "confusion_matrix": [
+          [
+            91,
+            0,
+            18
+          ],
+          [
+            17,
+            0,
+            5
+          ],
+          [
+            72,
+            0,
+            27
+          ]
+        ]
+      }
+    },
+    "classes": [
+      "LOSS",
+      "TIMEOUT",
+      "WIN"
+    ],
+    "validation_winner": "Frequency",
+    "mlp_minus_frequency": -0.013953313541212852,
+    "bootstrap_ci": [
+      -0.045544959273474794,
+      0.012098233583489755
+    ],
+    "supports_hypothesis": false,
+    "skipped": [],
+    "purged": 20,
+    "seed": 590,
+    "sklearn": "1.9.0",
+    "input_sha256": {
+      "0000.csv": "13bc67da577d9e8ed82fbde32f1c65be62818a15419057cc95af4ecb75743472",
+      "0001.csv": "12cae6c208a4ddd3d33caa37a3faee401541cd44fc3c03fd5146aa83edf71c4b",
+      "0002.csv": "0a61246de6c1dcdd17318833d560c29ca00e7d3e601828382bdd2321ccbd24dc",
+      "0003.csv": "372758b2c52ec28dc49ed989f06847c5312e4a9db445eca55069fb9094b2a588",
+      "0004.csv": "476af782870aee83fe8c6214e7ff50b892fa547f069610be00ef0b4ba70f5b80",
+      "0005.csv": "92ff9db2007576a6e8e7fdcdc43dee97c389ffae160c5704f086670c4c809ebf",
+      "0006.csv": "1584516b9548cf5dbe5a5bfadcb39841891f1b31e7d5a0a376a99b0afe118357",
+      "0007.csv": "9e9d27b174bf4979bc671fc2e87ca3c53f1053f2ee63e04e33237b195552fe07",
+      "0008.csv": "4c23ba1973a366efb1ba57459d7e3529f25c1b33f3a1b78b4c766b3b67a393c3",
+      "0009.csv": "82b02237abfd72937f29a896cd89d4c908bb0e68ce463b1a5435dd97fb3ba4ca",
+      "0010.csv": "1b233ff943038f211b1ede82440c2040e9aeceee53cb2761e5659730db7b3295",
+      "manifest.json": "4538a99115bc846650d66eb662426e7e095f48a2aa4fe2924fb94fd9647c7f1d"
+    }
+  }
+}

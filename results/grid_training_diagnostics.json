@@ -1,0 +1,24 @@
+{
+  "grid_training": [
+    {
+      "config": "alpha=0.01",
+      "epochs": 500,
+      "warnings": [
+        "Stochastic Optimizer: Maximum iterations (500) reached and the optimization hasn't converged yet."
+      ],
+      "validation_brier": 0.6429586966798537
+    },
+    {
+      "config": "alpha=0.1",
+      "epochs": 463,
+      "warnings": [],
+      "validation_brier": 0.6233212292348491
+    },
+    {
+      "config": "alpha=1",
+      "epochs": 185,
+      "warnings": [],
+      "validation_brier": 0.565618092149853
+    }
+  ]
+}

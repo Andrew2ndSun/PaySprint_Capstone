@@ -1,0 +1,134 @@
+{
+  "source_audit": {
+    "AAPL": {
+      "sessions": 2766,
+      "missing_sessions": 0,
+      "duplicate_dates": 0,
+      "blank_cells": 0,
+      "zero_volume": 0
+    },
+    "CAT": {
+      "sessions": 2766,
+      "missing_sessions": 0,
+      "duplicate_dates": 0,
+      "blank_cells": 0,
+      "zero_volume": 0
+    },
+    "DUK": {
+      "sessions": 2766,
+      "missing_sessions": 0,
+      "duplicate_dates": 0,
+      "blank_cells": 0,
+      "zero_volume": 0
+    },
+    "JNJ": {
+      "sessions": 2766,
+      "missing_sessions": 0,
+      "duplicate_dates": 0,
+      "blank_cells": 0,
+      "zero_volume": 0
+    },
+    "JPM": {
+      "sessions": 2766,
+      "missing_sessions": 0,
+      "duplicate_dates": 0,
+      "blank_cells": 0,
+      "zero_volume": 0
+    },
+    "MSFT": {
+      "sessions": 2766,
+      "missing_sessions": 0,
+      "duplicate_dates": 0,
+      "blank_cells": 0,
+      "zero_volume": 0
+    },
+    "PG": {
+      "sessions": 2766,
+      "missing_sessions": 0,
+      "duplicate_dates": 0,
+      "blank_cells": 0,
+      "zero_volume": 0
+    },
+    "SPY": {
+      "sessions": 2766,
+      "missing_sessions": 0,
+      "duplicate_dates": 0,
+      "blank_cells": 0,
+      "zero_volume": 0
+    },
+    "UNP": {
+      "sessions": 2766,
+      "missing_sessions": 0,
+      "duplicate_dates": 0,
+      "blank_cells": 0,
+      "zero_volume": 0
+    },
+    "WMT": {
+      "sessions": 2766,
+      "missing_sessions": 0,
+      "duplicate_dates": 0,
+      "blank_cells": 0,
+      "zero_volume": 0
+    },
+    "XOM": {
+      "sessions": 2766,
+      "missing_sessions": 0,
+      "duplicate_dates": 0,
+      "blank_cells": 0,
+      "zero_volume": 0
+    }
+  },
+  "training_outcomes": {
+    "LOSS": 392,
+    "WIN": 313,
+    "TIMEOUT": 125
+  },
+  "training_feature_medians": {
+    "relative_momentum": {
+      "LOSS": -0.28344484392295305,
+      "TIMEOUT": 0.3501209080179368,
+      "WIN": 0.6378823846794335
+    },
+    "trend": {
+      "LOSS": 3.3007298738892965,
+      "TIMEOUT": 3.822637847676957,
+      "WIN": 3.4331600170039334
+    },
+    "annual_volatility_pct": {
+      "LOSS": 18.508698161408773,
+      "TIMEOUT": 17.41789045555415,
+      "WIN": 23.73039390658202
+    },
+    "atr_pct": {
+      "LOSS": 1.5699,
+      "TIMEOUT": 1.4969,
+      "WIN": 1.9289
+    }
+  },
+  "training_feature_spearman": {
+    "relative_momentum": {
+      "relative_momentum": 1.0,
+      "trend": 0.7044418755353946,
+      "annual_volatility_pct": 0.04772498432412243,
+      "atr_pct": 0.007746106238088543
+    },
+    "trend": {
+      "relative_momentum": 0.7044418755353946,
+      "trend": 1.0,
+      "annual_volatility_pct": -0.11121065415065916,
+      "atr_pct": -0.14323198781552848
+    },
+    "annual_volatility_pct": {
+      "relative_momentum": 0.04772498432412243,
+      "trend": -0.11121065415065916,
+      "annual_volatility_pct": 1.0,
+      "atr_pct": 0.8082895318150782
+    },
+    "atr_pct": {
+      "relative_momentum": 0.007746106238088543,
+      "trend": -0.14323198781552848,
+      "annual_volatility_pct": 0.8082895318150782,
+      "atr_pct": 1.0
+    }
+  }
+}

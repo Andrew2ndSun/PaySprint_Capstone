@@ -1,0 +1,11 @@
+{
+  "ticker": "AAPL",
+  "as_of": "2025-12-31",
+  "model": "Frequency",
+  "probabilities": {
+    "LOSS": 0.472289156626506,
+    "TIMEOUT": 0.15060240963855423,
+    "WIN": 0.37710843373493974
+  },
+  "status": "research_only"
+}
